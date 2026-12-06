@@ -138,11 +138,12 @@ AI: Gemini (`tf_gkey`) and Claude (`tf_akey`) keys from the browser; TTS: Cartes
 
 <!-- AUTO:START — rewritten by tools/autoupdate.py on every push; do not edit by hand -->
 ## Current state (auto)
-- Updated: 2026-12-06 12:27 · commit `963a44f`
+- Updated: 2026-12-06 14:08 · commit `63b0e73`
 - APK version: 5.2.<build> · APP_VERSION 5.1.0 · sw cache tf-songsar-v5.10.1
 - File sizes (lines): index.html 11821 · home.html 312 · explainer/part.js 1205 · explainer/paper.js 671 · long-visuals.js 1554 · long-library.js 29 · fx/motion.js 295 · fx/shadow.js 167 · cloud-core.js 58
 - Other web files (new? add to CLAUDE.md tables): elements.js, lib-studio.js, life-series.js, songsar/backgrounds.js, songsar/elements-200.js, songsar/part.js, thumb-art.js
 - Latest changes (full list: CHANGELOG.md) — read these before starting; newer facts here win over older text above:
+  - 2026-12-06 · Gemini থেকে: সংসারের গল্পের লাইব্রেরি নতুন — ১২টা শর্ট + ১২টা লং গল্প, ৩ ক্যাটাগরি (পরিবার ও সংসার · বাবার ত্যাগ ও শৈশব · সমাজ ও বাস্তবতা); পুরনো ৫২টা বাদ · songsar/part.js · `63b0e73`
   - 2026-12-06 · Google Drive-এ কাজ: GEMINI.md (Gemini-র নির্দেশনা) যোগ, CLAUDE.md-তে Drive ফোল্ডারের নিয়ম · GEMINI.md · `963a44f`
   - 2026-12-06 · সংসারের গল্প পুরো আলাদা: কুইজের চেইন, থাম্বনেলের পছন্দ, লাইব্রেরি স্টুডিওর পছন্দ আলাদা; জীবন পাঠের বইয়ের নিয়ম ও ক্যাপশন আর এখানে আসে না · index.html, lib-studio.js · `5f01640`
   - 2026-12-06 · টেস্ট ঠিক: এমুলেটরে অ্যাপ খোলার ঠিকানা (MainActivity) সংশোধন · android/ci/smoke.sh · `c925cf0`
@@ -152,5 +153,4 @@ AI: Gemini (`tf_gkey`) and Claude (`tf_akey`) keys from the browser; TTS: Cartes
   - 2026-11-25 · থাম্বনেলের নতুন 'কার্ড' ডিজাইন (sus.lessons হুবহু): ওপরে মেরুন পিলে 'ঘটনা… মোড়', ধারাবাহিকে সোনালি ফ্রেমের ব্যাজে গল্পের নাম + বড় 'পর্ব ১'/'শেষ পর্ব', নিচে ক্রিম কার্ডে লোগো + বক্তার নাম + সংলাপ লাল শব্দে — জীবন পাঠে ডিফল্ট, ইসলামিকে দ্বিতীয় অপশন (এডিটরে 'কার্ড ⇄ সংলাপ'); সব লেখা এডিট করা যায়; AI প্রম্পটে এই ধাঁচের প্রসঙ্গ ও ঘরোয়া সংলাপ · index.html · `11fda30`
   - 2026-11-25 · থাম্বনেল/১ম ফ্রেম এডিটর পুরো: যেকোনো লেখা বদলানো ও নতুন লেখা যেকোনো জায়গায়, ফন্ট বদল (অ্যাপের + ডিভাইসে ইনস্টল করা বাংলা ফন্ট + ফন্ট ফাইল), বোল্ড, যেকোনো রঙ, মাপ স্লাইডার; নিজের PNG/JPG আপলোড, লাইব্রেরি থেকে জিনিস/ছবি/নিজের ছবি যোগ, ছবি কাটা, লেখার পেছনে/পুরো ফ্রেম, যেকোনো কিছু মুছুন; ধারাবাহিকের প্রতিটা পর্বের নাম সিরিজের নামে ('দুই প্রদীপের রাত · পর্ব ১' … 'শেষ পর্ব') — থাম্বনেল ও পর্বের তালিকায় · index.html, islamic/long.js, life-series.js, sw.js, thumb-art.js · `64c1744`
   - 2026-11-25 · প্রশ্ন-উত্তরের খেলা আরও জোরালো: ১০৯টা বিল্ট-ইন গল্পে (জীবন পাঠ ও ইসলামিক, শর্ট ও লং) গল্পের টুইস্ট নিয়ে হাতে লেখা কুইজ; প্রশ্নের আগে মনোবিজ্ঞানের খেলা ('মনোযোগের ছোট্ট পরীক্ষা', ভুলে যাওয়ার রেখা, কাজের স্মৃতি), শুরুতে 'যাঁরা ঠিক বলেছেন আপনাদের মনোযোগ তীক্ষ্ণ, আজও শেষে পরীক্ষা আছে'; Gmail দিয়ে ফোন-পিসিতে একই প্রশ্ন-উত্তর চেইন; কুইজ না থাকলে গল্পের মূল শব্দ ফাঁকা রেখে অটো প্রশ্ন · index.html, islamic/long-stories.js, islamic/stories-1.js, islamic/stories-2.js, islamic/stories-3.js, long-library.js +1 · `ba55b9a`
-  - 2026-11-25 · প্রশ্ন-উত্তরের খেলা: প্রতিটা ভিডিওর শেষে একটা কুইজ ('সঠিক উত্তর পরের ভিডিওর শুরুতে'), আর পরের যেকোনো গল্প খুললে শুরুতেই নিজে থেকে 'গত ভিডিওর প্রশ্ন ছিল… সঠিক উত্তর… যাঁরা ঠিক বলেছেন ধন্যবাদ' — কণ্ঠে বলা + উত্তর-কার্ড; পিন কমেন্ট/নাম লেখার ঝামেলা বাদ; AI প্রম্পটে টুইস্ট নিয়ে কুইজ লাইন — জীবন পাঠ ও ইসলামিক · index.html · `c2a2c44`
 <!-- AUTO:END -->
