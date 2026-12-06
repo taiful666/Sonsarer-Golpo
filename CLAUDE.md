@@ -124,11 +124,12 @@ AI: Gemini (`tf_gkey`) and Claude (`tf_akey`) keys from the browser; TTS: Cartes
 
 <!-- AUTO:START — rewritten by tools/autoupdate.py on every push; do not edit by hand -->
 ## Current state (auto)
-- Updated: 2026-12-06 11:03 · commit `06eb4e6`
+- Updated: 2026-12-06 11:37 · commit `c925cf0`
 - APK version: 5.2.<build> · APP_VERSION 5.1.0 · sw cache tf-songsar-v5.10.1
 - File sizes (lines): index.html 11821 · home.html 312 · explainer/part.js 1205 · explainer/paper.js 671 · long-visuals.js 1554 · long-library.js 29 · fx/motion.js 295 · fx/shadow.js 167 · cloud-core.js 58
 - Other web files (new? add to CLAUDE.md tables): elements.js, lib-studio.js, life-series.js, songsar/backgrounds.js, songsar/elements-200.js, songsar/part.js, thumb-art.js
 - Latest changes (full list: CHANGELOG.md) — read these before starting; newer facts here win over older text above:
+  - 2026-12-06 · টেস্ট ঠিক: এমুলেটরে অ্যাপ খোলার ঠিকানা (MainActivity) সংশোধন · android/ci/smoke.sh · `c925cf0`
   - 2026-12-06 · পুরো প্রজেক্ট সঠিক ফোল্ডার কাঠামোয় (android, .github, songsar, explainer, fx, vendor, tools) · .github/workflows/android.yml, .github/workflows/docs-sync.yml, .gitignore, .kilo/kilo.jsonc, android/README.md, android/app/build.gradle.kts +49 · `06eb4e6`
   - 2026-11-25 · থাম্বনেল ঠিক: পুরনো ডিজাইনের সেভ করা জায়গা/মাপের কারণে ধারাবাহিকের নাম মাঝখানে বিশাল হয়ে কেটে যাচ্ছিল — পুরনো জায়গা বাদ; উৎস + গল্পের নাম + পর্ব একটু নিচে নামিয়ে মাঝ বরাবর (সব রেশিওতে, প্রিভিউ/রিলের ওপরের বোতামে ঢাকা পড়ে না) · index.html · `d413944`
   - 2026-11-25 · থাম্বনেল সব নতুন করে: ১৬৩টা বিল্ট-ইন গল্পের থাম্বনেল হাতে লেখা (প্রসঙ্গ 'ঘটনা… মোড়' + গল্পের আসল জোরালো সংলাপ, '১০৮০'-কে 'দশ আশি' লেখা ঠিক); ইসলামিক থাম্বনেলে গল্পের উৎস বড় করে (কুরআনের ঘটনা · কারুনের সম্পদ, হাদিসের গল্প · …, নবীদের কাহিনি · …); ধারাবাহিকে গল্পের নাম খুব বড় + পর্ব/শেষ পর্ব — দুই ডিজাইনেই; AI প্রম্পটে 'গল্পের উৎস' লাইন · index.html, islamic/long-series.js, islamic/long-stories.js, islamic/mid-series.js, islamic/stories-1.js, islamic/stories-2.js +3 · `11d7836`
@@ -138,5 +139,4 @@ AI: Gemini (`tf_gkey`) and Claude (`tf_akey`) keys from the browser; TTS: Cartes
   - 2026-11-25 · প্রশ্ন-উত্তরের খেলা: প্রতিটা ভিডিওর শেষে একটা কুইজ ('সঠিক উত্তর পরের ভিডিওর শুরুতে'), আর পরের যেকোনো গল্প খুললে শুরুতেই নিজে থেকে 'গত ভিডিওর প্রশ্ন ছিল… সঠিক উত্তর… যাঁরা ঠিক বলেছেন ধন্যবাদ' — কণ্ঠে বলা + উত্তর-কার্ড; পিন কমেন্ট/নাম লেখার ঝামেলা বাদ; AI প্রম্পটে টুইস্ট নিয়ে কুইজ লাইন — জীবন পাঠ ও ইসলামিক · index.html · `c2a2c44`
   - 2026-11-25 · এক্সপোর্টে 'দর্শক টানার কৌশল' কার্ড: এক চাপে চালু/বন্ধ, শেষের কৌশল বাছাই (নাম বলব, আবার দেখা, ট্যাগ, তর্ক, পিন কমেন্ট, সেভ), থামুন কার্ড দেখাও/না, পোস্টের পর কী করবেন ১-৫ ধাপ কপি বোতামসহ; 'নাম বলব' দিলে পরের ভিডিওতে সেরা কমেন্টের নাম লেখার ঘর নিজে আসে আর ভিডিওর শেষে বসে যায় · index.html · `80b0b86`
   - 2026-11-25 · এনগেজমেন্টের কৌশল: টুইস্টের ঠিক আগে 'থামুন, আন্দাজ কমেন্টে লিখুন' কার্ড; গল্পের শেষে প্রতিবার আলাদা কৌশল (সেরা কমেন্টের নাম পরের ভিডিওতে, শেষ জেনে আবার দেখা, ট্যাগ, তর্ক, পিন কমেন্ট, সেভ); প্রকাশের প্যাকে পিন করার প্রথম কমেন্ট; ইসলামিক ক্যাপশনে ১/২/৩ প্রশ্ন + শেয়ার + ফলো; AI প্রম্পটে শুরুতে সূত্র, আন্দাজের মুহূর্ত আর মত-ভাগ-হওয়া প্রশ্ন — জীবন পাঠ ও ইসলামিক · index.html · `075aa80`
-  - 2026-11-25 · এনগেজমেন্ট: ৫৫টা ইসলামিক শর্ট গল্পের শেষে ১/২/৩ সংখ্যার তিন বিকল্প (আগে বেশিরভাগ শুধু হ্যাঁ/না), 'কমেন্টে শুধু সংখ্যাটা লিখুন', শেয়ারের ডাক আর পেজ ফলোর লাইন (আগে ছিল না); ১৫টা জীবন পাঠ লং গল্পে 'আপনি হলে কী করতেন?'-এর বদলে গল্পের নির্দিষ্ট পরিস্থিতির প্রশ্ন + তিন বিকল্প ('১, ২ না ৩' বলত অথচ বিকল্প ছিল দুটো), তুমি→আপনি; ইসলামিক ধারাবাহিকের মাঝের পর্বে সংখ্যার বিকল্প + আন্দাজ কমেন্ট + শেয়ার; ইসলামিক AI প্রম্পটে একই নিয়ম · index.html, islamic/long-series.js, islamic/mid-series.js, islamic/stories-1.js, islamic/stories-2.js, islamic/stories-3.js +1 · `91e15bb`
 <!-- AUTO:END -->

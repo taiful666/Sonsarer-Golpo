@@ -1,5 +1,6 @@
 # CHANGELOG — newest first (auto: one line per commit · date · message · files · commit)
 
+- 2026-12-06 · টেস্ট ঠিক: এমুলেটরে অ্যাপ খোলার ঠিকানা (MainActivity) সংশোধন · android/ci/smoke.sh · `c925cf0`
 - 2026-12-06 · পুরো প্রজেক্ট সঠিক ফোল্ডার কাঠামোয় (android, .github, songsar, explainer, fx, vendor, tools) · .github/workflows/android.yml, .github/workflows/docs-sync.yml, .gitignore, .kilo/kilo.jsonc, android/README.md, android/app/build.gradle.kts +49 · `06eb4e6`
 - 2026-11-25 · থাম্বনেল ঠিক: পুরনো ডিজাইনের সেভ করা জায়গা/মাপের কারণে ধারাবাহিকের নাম মাঝখানে বিশাল হয়ে কেটে যাচ্ছিল — পুরনো জায়গা বাদ; উৎস + গল্পের নাম + পর্ব একটু নিচে নামিয়ে মাঝ বরাবর (সব রেশিওতে, প্রিভিউ/রিলের ওপরের বোতামে ঢাকা পড়ে না) · index.html · `d413944`
 - 2026-11-25 · থাম্বনেল সব নতুন করে: ১৬৩টা বিল্ট-ইন গল্পের থাম্বনেল হাতে লেখা (প্রসঙ্গ 'ঘটনা… মোড়' + গল্পের আসল জোরালো সংলাপ, '১০৮০'-কে 'দশ আশি' লেখা ঠিক); ইসলামিক থাম্বনেলে গল্পের উৎস বড় করে (কুরআনের ঘটনা · কারুনের সম্পদ, হাদিসের গল্প · …, নবীদের কাহিনি · …); ধারাবাহিকে গল্পের নাম খুব বড় + পর্ব/শেষ পর্ব — দুই ডিজাইনেই; AI প্রম্পটে 'গল্পের উৎস' লাইন · index.html, islamic/long-series.js, islamic/long-stories.js, islamic/mid-series.js, islamic/stories-1.js, islamic/stories-2.js +3 · `11d7836`
