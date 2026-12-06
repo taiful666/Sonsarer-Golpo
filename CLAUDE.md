@@ -32,6 +32,20 @@ Goal of this file: do every change with the **fewest tokens**. Never re-read the
    "Current state (auto)" block at the end of this file. So the notes are always the latest — trust the
    AUTO block over older text if they disagree. Before pushing, `git pull --rebase origin main` (the bot may
    have pushed a notes commit).
+9. **Google Drive mirror (owner's rule — always):** the owner also works on this app with Gemini, in his Google
+   Drive folder **`TF STORY -2`** (folder id `1eW4Fnu7XcbnBTrYffxo4rp6sOczPssT8`, account taiful666@gmail.com).
+   - **Start of every chat:** list that folder (Google Drive connector, `parentId = '<id>'`). If there is a ZIP
+     with `gemini` in its name that is newer than the last `latest` ZIP, Gemini changed the code: download it,
+     unzip into a new empty dir, diff against the repo, bring its changes onto `dev` (read its `GEMINI-CHANGES.md`),
+     check, commit (`Gemini থেকে: …`), then continue.
+   - **After every push** (dev or main): upload the whole repo as one ZIP to that folder:
+     `git archive --format=zip --prefix="TF STORY -2/" -o "/tmp/TF STORY -2 (latest YYYY-MM-DD HHMM).zip" <branch>`,
+     then `create_file` with `parentId` = the folder id, `contentMimeType: application/zip`,
+     `disableConversionToGoogleType: true`, `base64Content: sha256:<hex>:<path>`. Name it
+     `TF STORY -2 (latest YYYY-MM-DD HHMM).zip` (Dhaka time). The connector cannot edit or delete older files —
+     just add the new one; the newest `latest` ZIP is always the truth.
+   - `GEMINI.md` (repo root, also inside every ZIP) is Gemini's instruction file. Keep it in step with this file's
+     workflow/rules when they change. Never put the signing key or API keys in Drive.
 
 ## What the app is
 Bangla story-video maker (canvas 2D animation → MP4 via WebCodecs). Web app (plain HTML/JS, no build step,
