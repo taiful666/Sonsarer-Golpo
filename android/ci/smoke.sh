@@ -6,7 +6,7 @@ echo "Installing $APK"
 adb install -r -g "$APK"
 adb shell pm grant com.taiful.songsar android.permission.POST_NOTIFICATIONS 2>/dev/null || true
 adb logcat -c
-adb shell am start -W -n com.taiful.songsar/.MainActivity --ez tf_selftest true
+adb shell am start -W -n com.taiful.songsar/com.taiful.tfstory.MainActivity --ez tf_selftest true
 for i in $(seq 1 36); do
   if adb logcat -d -s TFWeb:* | grep -q "SELFTEST"; then echo "web app ready after $((i*5))s"; break; fi
   sleep 5
@@ -14,7 +14,7 @@ done
 # the very first WebView start after install sometimes stalls on the emulator: relaunch once
 if ! adb logcat -d -s TFWeb:* | grep -q "SELFTEST"; then
   echo "no web app yet: relaunching once"
-  adb shell am start -W -S -n com.taiful.songsar/.MainActivity --ez tf_selftest true
+  adb shell am start -W -S -n com.taiful.songsar/com.taiful.tfstory.MainActivity --ez tf_selftest true
   for i in $(seq 1 36); do adb logcat -d -s TFWeb:* | grep -q "SELFTEST" && { echo "web app ready after relaunch, $((i*5))s"; break; }; sleep 5; done
 fi
 sleep 3
@@ -41,7 +41,7 @@ adb exec-out screencap -p > screen.png
 
 echo "---- start screen (home.html) ----"
 adb logcat -c
-adb shell am start -W -S -n com.taiful.songsar/.MainActivity
+adb shell am start -W -S -n com.taiful.songsar/com.taiful.tfstory.MainActivity
 for i in $(seq 1 15); do adb logcat -d -s TFWeb:* | grep -q 'page=/assets/www/index.html?part=songsar' && break; sleep 3; done
 adb logcat -d -s TFWeb:* | tail -4
 adb logcat -d -s TFWeb:* | grep -q 'page=/assets/www/index.html?part=songsar' || { echo "FAIL: start screen did not open"; OK=0; }
