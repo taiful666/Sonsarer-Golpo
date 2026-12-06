@@ -1,5 +1,6 @@
 # CHANGELOG — newest first (auto: one line per commit · date · message · files · commit)
 
+- 2026-12-06 · সংসারের গল্প পুরো আলাদা: কুইজের চেইন, থাম্বনেলের পছন্দ, লাইব্রেরি স্টুডিওর পছন্দ আলাদা; জীবন পাঠের বইয়ের নিয়ম ও ক্যাপশন আর এখানে আসে না · index.html, lib-studio.js · `5f01640`
 - 2026-12-06 · টেস্ট ঠিক: এমুলেটরে অ্যাপ খোলার ঠিকানা (MainActivity) সংশোধন · android/ci/smoke.sh · `c925cf0`
 - 2026-12-06 · পুরো প্রজেক্ট সঠিক ফোল্ডার কাঠামোয় (android, .github, songsar, explainer, fx, vendor, tools) · .github/workflows/android.yml, .github/workflows/docs-sync.yml, .gitignore, .kilo/kilo.jsonc, android/README.md, android/app/build.gradle.kts +49 · `06eb4e6`
 - 2026-11-25 · থাম্বনেল ঠিক: পুরনো ডিজাইনের সেভ করা জায়গা/মাপের কারণে ধারাবাহিকের নাম মাঝখানে বিশাল হয়ে কেটে যাচ্ছিল — পুরনো জায়গা বাদ; উৎস + গল্পের নাম + পর্ব একটু নিচে নামিয়ে মাঝ বরাবর (সব রেশিওতে, প্রিভিউ/রিলের ওপরের বোতামে ঢাকা পড়ে না) · index.html · `d413944`

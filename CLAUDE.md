@@ -124,11 +124,12 @@ AI: Gemini (`tf_gkey`) and Claude (`tf_akey`) keys from the browser; TTS: Cartes
 
 <!-- AUTO:START — rewritten by tools/autoupdate.py on every push; do not edit by hand -->
 ## Current state (auto)
-- Updated: 2026-12-06 11:37 · commit `c925cf0`
+- Updated: 2026-12-06 12:15 · commit `5f01640`
 - APK version: 5.2.<build> · APP_VERSION 5.1.0 · sw cache tf-songsar-v5.10.1
 - File sizes (lines): index.html 11821 · home.html 312 · explainer/part.js 1205 · explainer/paper.js 671 · long-visuals.js 1554 · long-library.js 29 · fx/motion.js 295 · fx/shadow.js 167 · cloud-core.js 58
 - Other web files (new? add to CLAUDE.md tables): elements.js, lib-studio.js, life-series.js, songsar/backgrounds.js, songsar/elements-200.js, songsar/part.js, thumb-art.js
 - Latest changes (full list: CHANGELOG.md) — read these before starting; newer facts here win over older text above:
+  - 2026-12-06 · সংসারের গল্প পুরো আলাদা: কুইজের চেইন, থাম্বনেলের পছন্দ, লাইব্রেরি স্টুডিওর পছন্দ আলাদা; জীবন পাঠের বইয়ের নিয়ম ও ক্যাপশন আর এখানে আসে না · index.html, lib-studio.js · `5f01640`
   - 2026-12-06 · টেস্ট ঠিক: এমুলেটরে অ্যাপ খোলার ঠিকানা (MainActivity) সংশোধন · android/ci/smoke.sh · `c925cf0`
   - 2026-12-06 · পুরো প্রজেক্ট সঠিক ফোল্ডার কাঠামোয় (android, .github, songsar, explainer, fx, vendor, tools) · .github/workflows/android.yml, .github/workflows/docs-sync.yml, .gitignore, .kilo/kilo.jsonc, android/README.md, android/app/build.gradle.kts +49 · `06eb4e6`
   - 2026-11-25 · থাম্বনেল ঠিক: পুরনো ডিজাইনের সেভ করা জায়গা/মাপের কারণে ধারাবাহিকের নাম মাঝখানে বিশাল হয়ে কেটে যাচ্ছিল — পুরনো জায়গা বাদ; উৎস + গল্পের নাম + পর্ব একটু নিচে নামিয়ে মাঝ বরাবর (সব রেশিওতে, প্রিভিউ/রিলের ওপরের বোতামে ঢাকা পড়ে না) · index.html · `d413944`
@@ -138,5 +139,4 @@ AI: Gemini (`tf_gkey`) and Claude (`tf_akey`) keys from the browser; TTS: Cartes
   - 2026-11-25 · প্রশ্ন-উত্তরের খেলা আরও জোরালো: ১০৯টা বিল্ট-ইন গল্পে (জীবন পাঠ ও ইসলামিক, শর্ট ও লং) গল্পের টুইস্ট নিয়ে হাতে লেখা কুইজ; প্রশ্নের আগে মনোবিজ্ঞানের খেলা ('মনোযোগের ছোট্ট পরীক্ষা', ভুলে যাওয়ার রেখা, কাজের স্মৃতি), শুরুতে 'যাঁরা ঠিক বলেছেন আপনাদের মনোযোগ তীক্ষ্ণ, আজও শেষে পরীক্ষা আছে'; Gmail দিয়ে ফোন-পিসিতে একই প্রশ্ন-উত্তর চেইন; কুইজ না থাকলে গল্পের মূল শব্দ ফাঁকা রেখে অটো প্রশ্ন · index.html, islamic/long-stories.js, islamic/stories-1.js, islamic/stories-2.js, islamic/stories-3.js, long-library.js +1 · `ba55b9a`
   - 2026-11-25 · প্রশ্ন-উত্তরের খেলা: প্রতিটা ভিডিওর শেষে একটা কুইজ ('সঠিক উত্তর পরের ভিডিওর শুরুতে'), আর পরের যেকোনো গল্প খুললে শুরুতেই নিজে থেকে 'গত ভিডিওর প্রশ্ন ছিল… সঠিক উত্তর… যাঁরা ঠিক বলেছেন ধন্যবাদ' — কণ্ঠে বলা + উত্তর-কার্ড; পিন কমেন্ট/নাম লেখার ঝামেলা বাদ; AI প্রম্পটে টুইস্ট নিয়ে কুইজ লাইন — জীবন পাঠ ও ইসলামিক · index.html · `c2a2c44`
   - 2026-11-25 · এক্সপোর্টে 'দর্শক টানার কৌশল' কার্ড: এক চাপে চালু/বন্ধ, শেষের কৌশল বাছাই (নাম বলব, আবার দেখা, ট্যাগ, তর্ক, পিন কমেন্ট, সেভ), থামুন কার্ড দেখাও/না, পোস্টের পর কী করবেন ১-৫ ধাপ কপি বোতামসহ; 'নাম বলব' দিলে পরের ভিডিওতে সেরা কমেন্টের নাম লেখার ঘর নিজে আসে আর ভিডিওর শেষে বসে যায় · index.html · `80b0b86`
-  - 2026-11-25 · এনগেজমেন্টের কৌশল: টুইস্টের ঠিক আগে 'থামুন, আন্দাজ কমেন্টে লিখুন' কার্ড; গল্পের শেষে প্রতিবার আলাদা কৌশল (সেরা কমেন্টের নাম পরের ভিডিওতে, শেষ জেনে আবার দেখা, ট্যাগ, তর্ক, পিন কমেন্ট, সেভ); প্রকাশের প্যাকে পিন করার প্রথম কমেন্ট; ইসলামিক ক্যাপশনে ১/২/৩ প্রশ্ন + শেয়ার + ফলো; AI প্রম্পটে শুরুতে সূত্র, আন্দাজের মুহূর্ত আর মত-ভাগ-হওয়া প্রশ্ন — জীবন পাঠ ও ইসলামিক · index.html · `075aa80`
 <!-- AUTO:END -->
