@@ -36,7 +36,7 @@
     exp: { name: 'এক্সপ্লেনার ভিডিও', cats: () => EXP_CATS, styles: () => [], long: true, maxN: 5, defMin: 8 }
   };
   /* remembered choices per section */
-  const KEY = () => 'tf_xls_' + section();
+  const KEY = () => 'tf_xls_' + ((typeof TF_SONGSAR !== 'undefined' && TF_SONGSAR) ? 'songsar_' : '') + section();
   function get() { try { return JSON.parse(localStorage.getItem(KEY()) || '{}') || {}; } catch (e) { return {}; } }
   function put(o) { try { localStorage.setItem(KEY(), JSON.stringify(Object.assign(get(), o))); } catch (e) { } }
 

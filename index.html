@@ -10033,7 +10033,7 @@ function initShareSheet() {
    (tag + episode badge → big headline → accent bar → one-line subject → watch pill). Text sits around the middle,
    so every feed crop (9:16, 4:5, 1:1, 16:9) and every phone shows it. Manual edits: story.cover.pro
    {tag, ep, h, sub, cta} — empty = auto, "-" = hide; in h "|" = new line, {word} = highlighted. ===================== */
-const PRO_KIND = TF_EXP ? 'exp' : TF_ISL ? 'isl' : 'story';
+const PRO_KIND = TF_EXP ? 'exp' : TF_ISL ? 'isl' : TF_SONGSAR ? 'songsar' : 'story';
 const PRO_PAL = {
   story: { bg: '#1B0F08', tint: 'rgba(255,160,80,.30)', band: '12,6,2', hi: '#FFD23F', tag: '#C62F22', ep: '#FFD23F', epText: '#2A1500', cta: 'rgba(255,255,255,.14)', ctaLine: 'rgba(255,255,255,.55)' },
   isl: { bg: '#06231A', tint: 'rgba(120,200,160,.22)', band: '3,20,14', hi: '#F2C14E', tag: '#0F6B4F', ep: '#F2C14E', epText: '#082A1F', cta: 'rgba(255,255,255,.12)', ctaLine: 'rgba(242,193,78,.7)' },
@@ -11185,7 +11185,7 @@ body.hub-on{overflow:hidden}
 - "## cta | <দর্শকের নিজের জীবনের প্রশ্ন> | ১. <বিকল্প>, ২. <বিকল্প>, ৩. <বিকল্প>": ঠিক তিনটা বিকল্প, শুরুতে ১. ২. ৩.; "হ্যাঁ, না" ধরনের দুই বিকল্প নয়।
 - cta-র পরের লাইন এই ক্রমে: (১) চাইলে এক লাইনের ছোট আমল ("আজই মাকে একটা ফোন দিন।") (২) "১, ২ না ৩? কমেন্টে শুধু সংখ্যাটা লিখুন।" (৩) শেয়ারের ডাক, কাকে পাঠাবে: "ভিডিওটা পাঠান এমন একজনকে, যার…" (৪) "এমন ঈমান জাগানো গল্প প্রতিদিন আসে, পেজটা ফলো করে রাখুন।"
 - প্রথম লাইনেই ধাক্কা বা প্রশ্ন (প্রথম ৩ সেকেন্ড): পরিবেশের বর্ণনা দিয়ে শুরু নয়।`;
-    window.TF_PROMPT_RULES = function () { return _r.apply(this, arguments) + (LIFE ? TF_LIFE_PLAN.rules() : ISL_THUMB); };
+    window.TF_PROMPT_RULES = function () { return _r.apply(this, arguments) + (TF_SONGSAR ? '' : LIFE ? TF_LIFE_PLAN.rules() : ISL_THUMB); };
   }
 
   // captions: one-number comment ask, a named share line, the daily follow line; placeholder questions replaced
@@ -11197,7 +11197,7 @@ body.hub-on{overflow:hidden}
     return { q, ops };
   };
   const bnN = n => (typeof bn === 'function' ? bn(n) : n);
-  if (LIFE && typeof publishPack === 'function') {
+  if (LIFE && !TF_SONGSAR && typeof publishPack === 'function') {
     const _pp = publishPack;
     publishPack = function (st) {
       const pk = _pp.apply(this, arguments);
@@ -11596,7 +11596,7 @@ body.hub-on{overflow:hidden}
 (function () {
   'use strict';
   if (typeof TF_ISL === 'undefined' || TF_EXP) return;
-  const SEC = TF_ISL ? 'isl' : 'life', LK = 'tf_quiz_last_' + SEC, AK = 'tf_quiz_ans_for_' + SEC;
+  const SEC = TF_ISL ? 'isl' : TF_SONGSAR ? 'songsar' : 'life', LK = 'tf_quiz_last_' + SEC, AK = 'tf_quiz_ans_for_' + SEC;
   const BN = '০১২৩৪৫৬৭৮৯', bnN = n => String(n).replace(/\d/g, d => BN[d]);
   const on = () => typeof S === 'undefined' || S.engage !== false;
   const hash = s => { let h = 7; String(s || '').split('').forEach(ch => { h = (h * 31 + ch.charCodeAt(0)) >>> 0; }); return h; };
